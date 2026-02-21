@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+dist/
+.env
+.dev.vars
+wrangler.toml
+*.log
+.DS_Store
+public/
+.claude/

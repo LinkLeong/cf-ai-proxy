@@ -1,0 +1,27 @@
+{
+  "name": "cf-ai-proxy",
+  "version": "1.0.0",
+  "description": "AI API Proxy with load balancing on Cloudflare Workers",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test-local.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "proxy",
+    "openai",
+    "claude",
+    "load-balancing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
